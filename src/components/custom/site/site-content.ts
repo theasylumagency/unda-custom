@@ -12,7 +12,7 @@ export const primaryNavigation: readonly SiteLinkItem[] = [
   },
   {
     label: "Social Operator",
-    href: "https://social.unda.ai",
+    href: "https://social.unda.pro",
     external: true,
   },
   {
@@ -38,7 +38,7 @@ export const footerGroups: ReadonlyArray<{
     links: [
       {
         label: "Social Operator",
-        href: "https://social.unda.ai",
+        href: "https://social.unda.pro",
         external: true,
       },
     ],
@@ -46,7 +46,7 @@ export const footerGroups: ReadonlyArray<{
   {
     title: "ECOSYSTEM",
     links: [
-      { label: "unda.ai", href: "https://unda.ai", external: true },
+      { label: "unda.pro", href: "https://unda.pro", external: true },
       {
         label: "theasylum.agency",
         href: "https://theasylum.agency",

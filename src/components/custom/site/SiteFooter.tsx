@@ -21,7 +21,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
       <div className={styles.footerInner}>
         <div className={styles.brandColumn}>
           <Link className={styles.footerBrand} href={`/${locale}`} aria-label={homeLabel}>
-            unda.ai
+            unda.pro
           </Link>
           <p>
             {footerBrand}

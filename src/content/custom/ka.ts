@@ -4,7 +4,7 @@ export const ka = {
     description: "AI ოპერატორები, შექმნილი თქვენი პროცესების, წესების, სისტემებისა და საზღვრების გარშემო.",
   },
   site: {
-    homeLabel: "custom.unda.ai-ის მთავარი გვერდი",
+    homeLabel: "custom.unda.pro-ის მთავარი გვერდი",
     currentLanguage: "მიმდინარე ენა: ქართული",
     primaryNavigationLabel: "მთავარი ნავიგაცია",
     mobileNavigationLabel: "მობილური ნავიგაცია",
@@ -15,7 +15,7 @@ export const ka = {
     mobileTagline: "ინდივიდუალური AI ოპერატორები",
     primaryNavigation: [
       { label: "გადაწყვეტილებები", href: "#operator-profiles" },
-      { label: "სოციალური მედიის ოპერატორი", href: "https://social.unda.ai", external: true },
+      { label: "სოციალური მედიის ოპერატორი", href: "https://social.unda.pro", external: true },
       { label: "პროექტის დაწყება", href: "#operator-intake", emphasis: true },
     ],
     footerGroups: [
@@ -29,13 +29,13 @@ export const ka = {
       {
         title: "პროდუქტები",
         links: [
-          { label: "სოციალური მედიის ოპერატორი", href: "https://social.unda.ai", external: true },
+          { label: "სოციალური მედიის ოპერატორი", href: "https://social.unda.pro", external: true },
         ],
       },
       {
         title: "ეკოსისტემა",
         links: [
-          { label: "unda.ai", href: "https://unda.ai", external: true },
+          { label: "unda.pro", href: "https://unda.pro", external: true },
           { label: "theasylum.agency", href: "https://theasylum.agency", external: true },
         ],
       },
@@ -51,7 +51,7 @@ export const ka = {
     footerBrandHighlight: "რეალური სამუშაოს გარშემო.",
     footerCredit: "პროექტი: ",
     footerCreditLink: "theasylum.agency",
-    footerCopyright: "© 2026 unda.ai",
+    footerCopyright: "© 2026 unda.pro",
   },
   hero: {
     scrollCue: "ჩამოსქროლეთ",

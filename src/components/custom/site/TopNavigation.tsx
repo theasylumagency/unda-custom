@@ -150,7 +150,7 @@ export function TopNavigation({ locale }: { locale: Locale }) {
     >
       <div className={styles.navigationShell}>
         <Link className={styles.brand} href={`/${locale}`} aria-label={homeLabel} onClick={closeMenu}>
-          <span>unda.ai</span>
+          <span>unda.pro</span>
           <i aria-hidden="true">/</i>
           <small>CUSTOM</small>
         </Link>

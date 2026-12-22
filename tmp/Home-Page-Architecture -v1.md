@@ -1,8 +1,8 @@
-## **custom.unda.ai — Home Page Architecture v1** 
+## **custom.unda.pro — Home Page Architecture v1** 
 
 ## **1. გვერდის მთავარი ამოცანა** 
 
-`custom.unda.ai` - ის Home არ უნდა ცდილობდეს ყველა შესაძლებლობის დეტალურად აღწერას . 
+`custom.unda.pro` - ის Home არ უნდა ცდილობდეს ყველა შესაძლებლობის დეტალურად აღწერას . 
 
 მისი ამოცანაა : 
 
@@ -571,7 +571,7 @@ In real projects, a member of our team personally works with every partner to un
 
 • Talk to Us 
 
-## **unda.ai** 
+## **unda.pro** 
 
 - Social Operator • Finance Operator 
 

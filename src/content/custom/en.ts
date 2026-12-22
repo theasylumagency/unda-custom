@@ -4,7 +4,7 @@ export const en = {
     description: "AI operators shaped around your processes, rules, systems and boundaries.",
   },
   site: {
-    homeLabel: "custom.unda.ai home",
+    homeLabel: "custom.unda.pro home",
     currentLanguage: "Current language: English",
     primaryNavigationLabel: "Primary navigation",
     mobileNavigationLabel: "Mobile navigation",
@@ -15,7 +15,7 @@ export const en = {
     mobileTagline: "CUSTOM AI OPERATORS",
     primaryNavigation: [
       { label: "Solutions", href: "#operator-profiles" },
-      { label: "Social Operator", href: "https://social.unda.ai", external: true },
+      { label: "Social Operator", href: "https://social.unda.pro", external: true },
       { label: "Start a Project", href: "#operator-intake", emphasis: true },
     ],
     footerGroups: [
@@ -29,13 +29,13 @@ export const en = {
       {
         title: "PRODUCTS",
         links: [
-          { label: "Social Operator", href: "https://social.unda.ai", external: true },
+          { label: "Social Operator", href: "https://social.unda.pro", external: true },
         ],
       },
       {
         title: "ECOSYSTEM",
         links: [
-          { label: "unda.ai", href: "https://unda.ai", external: true },
+          { label: "unda.pro", href: "https://unda.pro", external: true },
           { label: "theasylum.agency", href: "https://theasylum.agency", external: true },
         ],
       },
@@ -51,7 +51,7 @@ export const en = {
     footerBrandHighlight: "real work.",
     footerCredit: "A project by ",
     footerCreditLink: "theasylum.agency",
-    footerCopyright: "© 2026 unda.ai",
+    footerCopyright: "© 2026 unda.pro",
   },
   hero: {
     scrollCue: "Scroll",

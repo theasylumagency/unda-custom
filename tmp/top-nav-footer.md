@@ -2,7 +2,7 @@ Top Navigation
 
 ჩემი რეკომენდებული სტრუქტურაა:
 
-UNDA.AI / CUSTOM
+UNDA.PRO / CUSTOM
 
 Solutions
 Social Operator
@@ -10,7 +10,7 @@ Start a Project
 KA / EN
 მარცხენა მხარე
 
-unda.ai — მთავარი ბრენდის ნიშანი.
+unda.pro — მთავარი ბრენდის ნიშანი.
 
 მის გვერდით ან ქვემოთ პატარა descriptor:
 
@@ -18,10 +18,10 @@ CUSTOM OPERATORS
 
 მაგალითად:
 
-unda.ai
+unda.pro
 CUSTOM OPERATORS
 
-Logo-ს დაჭერა უნდა აბრუნებდეს custom.unda.ai-ის მთავარ გვერდზე და არა unda.ai-ზე. მთავარი პლატფორმის ბმული მოგვიანებით footer-ში გამოჩნდება.
+Logo-ს დაჭერა უნდა აბრუნებდეს custom.unda.pro-ის მთავარ გვერდზე და არა unda.pro-ზე. მთავარი პლატფორმის ბმული მოგვიანებით footer-ში გამოჩნდება.
 
 ცენტრალური navigation
 Solutions
@@ -34,7 +34,7 @@ use case-ები;
 რომელ სამუშაოებზე შეიძლება Operator-ის შექმნა.
 Social Operator
 
-გარე ბმული social.unda.ai-ზე.
+გარე ბმული social.unda.pro-ზე.
 
 შეიძლება ჰქონდეს ძალიან მცირე external-link ისარი, რათა გასაგები იყოს, რომ მომხმარებელი ცალკე პროდუქტზე გადადის.
 
@@ -93,7 +93,7 @@ Scroll down-ის დროს შეიძლება ნელა დაი�
 
 Mobile-ზე:
 
-unda.ai / CUSTOM        MENU
+unda.pro / CUSTOM        MENU
 
 Menu გაიხსნას სრულეკრანიან ან თითქმის სრულეკრანიან პანელად:
 
@@ -115,7 +115,7 @@ Footer-ის ფუნქციაა:
 იურიდიული და საკონტაქტო ინფორმაცია;
 theasylum.agency-სთან კავშირის ფრთხილად დაფიქსირება.
 რეკომენდებული სტრუქტურა
-unda.ai
+unda.pro
 Custom operators built around real work.
 
 CUSTOM
@@ -127,14 +127,14 @@ Social Operator
 Finance Operator — Coming later
 
 ECOSYSTEM
-unda.ai
+unda.pro
 theasylum.agency
 
 LEGAL
 Privacy
 Terms
 
-© 2026 unda.ai
+© 2026 unda.pro
 მნიშვნელოვანი კორექტირება
 
 Finance Operator footer-ში მხოლოდ მაშინ უნდა გამოჩნდეს, თუ უკვე გვაქვს მისთვის გვერდი ან მინიმუმ coming-soon destination.
@@ -151,7 +151,7 @@ PRODUCTS
 Social Operator
 
 ECOSYSTEM
-unda.ai
+unda.pro
 theasylum.agency
 
 LEGAL
@@ -183,7 +183,7 @@ A project by theasylum.agency
 
 Created by theasylum.agency
 
-პირველი უკეთესია, რადგან unda.ai-ს დამოუკიდებელ პროდუქტად ტოვებს და მხოლოდ ეკოსისტემურ კავშირს აჩვენებს.
+პირველი უკეთესია, რადგან unda.pro-ს დამოუკიდებელ პროდუქტად ტოვებს და მხოლოდ ეკოსისტემურ კავშირს აჩვენებს.
 
 ეს არ უნდა იყოს დიდი agency promotion.
 
@@ -203,14 +203,14 @@ Footer შეიძლება იყოს 60–80vh desktop-ზე, მაგ
 Mobile-ზე ყველა ჯგუფი ვერტიკალურად ჩამოეწყოს, მაგრამ accordion არ არის საჭირო. ბმულების რაოდენობა მცირეა.
 
 რეკომენდებული საბოლოო Top Nav
-unda.ai / CUSTOM
+unda.pro / CUSTOM
 
 Solutions
 Social Operator ↗
 Start a Project
 KA / EN
 რეკომენდებული საბოლოო Footer
-unda.ai
+unda.pro
 
 Built around real work.
 
@@ -222,7 +222,7 @@ PRODUCTS
 Social Operator ↗
 
 ECOSYSTEM
-unda.ai ↗
+unda.pro ↗
 theasylum.agency ↗
 
 LEGAL
@@ -230,4 +230,4 @@ Privacy
 Terms
 
 A project by theasylum.agency
-© 2026 unda.ai
+© 2026 unda.pro

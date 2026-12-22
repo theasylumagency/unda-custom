@@ -35,7 +35,7 @@ READY-MADE OPERATOR
 
 ან:
 
-AVAILABLE AS SOCIAL.UNDA.AI
+AVAILABLE AS SOCIAL.UNDA.PRO
 
 მაგრამ ეს label ვიზუალურად მეორეხარისხოვანი უნდა იყოს.
 
